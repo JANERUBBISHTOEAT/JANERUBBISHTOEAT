@@ -71,7 +71,9 @@ Here are some ideas to get you started:
   <br/>
   <div>
     <p>一些勋章：</p>
-    <img src="https://github-profile-trophy-orcin-eta.vercel.app/?username=JANERUBBISHTOEAT&theme=flat&no-frame=true&margin-w=30" alt="JANERUBBISHTOEAT GitHub trophies" />
+    <a href="https://github.com/JANERUBBISHTOEAT?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="72" height="72" alt="Pull Shark (Bronze)" /></a>
+    <a href="https://github.com/JANERUBBISHTOEAT?tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="72" height="72" alt="Quickdraw" /></a>
+    <a href="https://github.com/JANERUBBISHTOEAT?tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="72" height="72" alt="YOLO" /></a>
   </div>
 </div>
 
