@@ -6,7 +6,7 @@
 
 > 🇨🇳 杭州 → 🇨🇦 多伦多
 
-> 多伦多大学 · 计算机科学理学学士（Specialist）
+> 多伦多大学 · 计算机科学 BSc
 
 > 杭州高级中学
 
@@ -15,7 +15,7 @@
 ---
 
 [![W2W.SPACE](https://socialify.git.ci/JANERUBBISHTOEAT/W2W.SPACE/image?font=Raleway&language=1&logo=https%3A%2F%2Fw2w.space%2Fsvg%2Fw2w_flat.svg&name=1&pattern=Diagonal+Stripes&theme=Auto)](https://w2w.space)
-> [W2W.SPACE](https://w2w.space) 是一个极简的点对点文件和文本分享工具。
+> [W2W.SPACE](https://w2w.space) 是一个极简的 P2P 文件和文本分享工具。
 
 ---
 
