@@ -6,7 +6,7 @@
 
 > 🇨🇳 Hangzhou → 🇨🇦 Toronto
 
-> University of Toronto · BSc in Computer Science
+> University of Toronto · B.Sc., Computer Science Specialist
 
 > Hangzhou High School
 
@@ -15,7 +15,7 @@
 ---
 
 [![W2W.SPACE](https://socialify.git.ci/JANERUBBISHTOEAT/W2W.SPACE/image?font=Raleway&language=1&logo=https%3A%2F%2Fw2w.space%2Fsvg%2Fw2w_flat.svg&name=1&pattern=Diagonal+Stripes&theme=Auto)](https://w2w.space)
-> [W2W.SPACE](https://w2w.space) is a minimal P2P tool for sharing files and text.
+> [W2W.SPACE](https://w2w.space) is a minimal peer-to-peer tool for sharing files and text.
 
 ---
 
