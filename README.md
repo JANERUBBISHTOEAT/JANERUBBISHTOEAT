@@ -50,7 +50,7 @@
     <br/> <br/>
     <p>Language activity over the last 30 days</p>
     <a href="https://wakatime.com/share/@JANERUBBISHTOEAT/f8f62afa-ef6e-4426-96cd-ed8df09377e2.svg">
-      <img width="70%" src="https://wakatime.com/share/@JANERUBBISHTOEAT/f8f62afa-ef6e-4426-96cd-ed8df09377e2.svg" alt="WakaTime language activity over the last 30 days" />
+      <img width="70%" src="https://wakatime.com/share/@JANERUBBISHTOEAT/f8f62afa-ef6e-4426-96cd-ed8df09377e2.png?profile=30d-v2" alt="WakaTime language activity over the last 30 days" />
     </a>
   </div>
   <br/>
