@@ -50,7 +50,7 @@
     <br/> <br/>
     <p>近 30 天的语言使用</p>
     <a href="https://wakatime.com/share/@JANERUBBISHTOEAT/f8f62afa-ef6e-4426-96cd-ed8df09377e2.svg">
-      <img width="70%" src="https://wakatime.com/share/@JANERUBBISHTOEAT/f8f62afa-ef6e-4426-96cd-ed8df09377e2.png?profile=30d-v2" alt="WakaTime 近 30 天的语言使用" />
+      <img width="70%" src="https://wakatime.com/share/@JANERUBBISHTOEAT/f8f62afa-ef6e-4426-96cd-ed8df09377e2.svg?profile=30d-v2" alt="WakaTime 近 30 天的语言使用" />
     </a>
   </div>
   <br/>
