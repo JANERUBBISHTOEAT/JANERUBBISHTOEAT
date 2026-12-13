@@ -12,8 +12,6 @@
 
 > *Yours to Discover*
 
-<sub>“Total Commits” 是近 12 个月的估算值，合计公开提交和私有贡献。私有贡献也可能包括 Issue 和 PR。</sub>
-
 ---
 
 [![W2W.SPACE](https://socialify.git.ci/JANERUBBISHTOEAT/W2W.SPACE/image?font=Raleway&language=1&logo=https%3A%2F%2Fw2w.space%2Fsvg%2Fw2w_flat.svg&name=1&pattern=Diagonal+Stripes&theme=Auto)](https://w2w.space)
@@ -28,9 +26,7 @@
     <a href="https://github.com/JANERUBBISHTOEAT?tab=followers"><img src="https://img.shields.io/github/followers/JANERUBBISHTOEAT?style=flat&label=GitHub&color=41b883" alt="查看 GitHub 关注者列表" /></a>
     <br/>
     <br/>
-    <p>自 2023 年 10 月 14 日起的访问次数<br/>
-      <sub>按徽章请求次数统计，含重复访问。</sub>
-    </p>
+    <p>自 2023 年 10 月 14 日起的访问次数</p>
     <a href="https://visitorbadge.io/status?path=JANERUBBISHTOEAT"><img src="https://api.visitorbadge.io/api/visitors?path=JANERUBBISHTOEAT&label=Page%20hits&countColor=%2337d67a&style=flat&labelStyle=none" alt="查看访问次数统计" /></a>
   </div>
 </div>
@@ -47,17 +43,15 @@
       <img src="https://github-readme-stats-azmiao.vercel.app/api/top-langs/?username=janerubbishtoeat&layout=compact" alt="GitHub 仓库中各语言的代码字节占比" />
     </a>
     <br/> <br/>
-    <p><a href="https://wakatime.com/@JANERUBBISHTOEAT">WakaTime</a> · 各语言编程时长<br/>
-      <sub>统计截至昨天。GitHub 缓存的图表可能稍有延迟。</sub>
-    </p>
-    <p>近 7 天 · <a href="https://wakatime.com/share/@JANERUBBISHTOEAT/9bf46318-3dc7-4f51-a8b4-a14886602a82.svg">查看 SVG 原图</a></p>
+    <p><a href="https://wakatime.com/@JANERUBBISHTOEAT">WakaTime</a> · 各语言编程时长</p>
+    <p>近 7 天</p>
     <a href="https://wakatime.com/share/@JANERUBBISHTOEAT/9bf46318-3dc7-4f51-a8b4-a14886602a82.svg">
-      <img width="100%" src="https://wakatime.com/share/@JANERUBBISHTOEAT/9bf46318-3dc7-4f51-a8b4-a14886602a82.svg" alt="WakaTime 近 7 天的语言使用" />
+      <img width="70%" src="https://wakatime.com/share/@JANERUBBISHTOEAT/9bf46318-3dc7-4f51-a8b4-a14886602a82.svg" alt="WakaTime 近 7 天的语言使用" />
     </a>
     <br/> <br/>
-    <p>近 30 天 · <a href="https://wakatime.com/share/@JANERUBBISHTOEAT/f8f62afa-ef6e-4426-96cd-ed8df09377e2.svg?profile=30d-v2">查看 SVG 原图</a></p>
+    <p>近 30 天</p>
     <a href="https://wakatime.com/share/@JANERUBBISHTOEAT/f8f62afa-ef6e-4426-96cd-ed8df09377e2.svg?profile=30d-v2">
-      <img width="100%" src="https://wakatime.com/share/@JANERUBBISHTOEAT/f8f62afa-ef6e-4426-96cd-ed8df09377e2.svg?profile=30d-v2" alt="WakaTime 近 30 天的语言使用" />
+      <img width="70%" src="https://wakatime.com/share/@JANERUBBISHTOEAT/f8f62afa-ef6e-4426-96cd-ed8df09377e2.svg?profile=30d-v2" alt="WakaTime 近 30 天的语言使用" />
     </a>
   </div>
   <br/>
