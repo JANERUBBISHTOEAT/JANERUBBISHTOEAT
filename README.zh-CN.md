@@ -39,7 +39,7 @@
 
   <div>
     <p>GitHub 编程语言占比（按代码量）</p>
-    <a href="https://github.com/JANERUBBISHTOEAT?tab=repositories">
+    <a href="https://wakatime.com/@JANERUBBISHTOEAT">
       <img src="https://github-readme-stats-azmiao.vercel.app/api/top-langs/?username=janerubbishtoeat&layout=compact" alt="GitHub 仓库中各语言的代码字节占比" />
     </a>
     <br/> <br/>

@@ -39,7 +39,7 @@
 
   <div>
     <p>GitHub languages by code size</p>
-    <a href="https://github.com/JANERUBBISHTOEAT?tab=repositories">
+    <a href="https://wakatime.com/@JANERUBBISHTOEAT">
       <img src="https://github-readme-stats-azmiao.vercel.app/api/top-langs/?username=janerubbishtoeat&layout=compact" alt="Language breakdown by bytes of code in GitHub repositories" />
     </a>
     <br/> <br/>
